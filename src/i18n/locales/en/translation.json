@@ -3,6 +3,7 @@
     "loading": "Loading",
     "retry": "Retry",
     "refresh": "Refresh",
+    "button_copy_bitcoin_address": "Copy Bitcoin address",
     "button_copy_text": "Copy",
     "button_copy_text_confirmed": "Copied",
     "back": "Back",

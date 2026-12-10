@@ -33,6 +33,7 @@ const CopyableAddress = ({ className, ...props }: CopyableAddressProps) => {
     <div className={cn('flex min-w-0 items-center gap-2', className)}>
       <PlainAddress {...props} />
       <CopyButton
+        aria-label={t('global.button_copy_bitcoin_address')}
         value={props.value}
         text={<CopyIcon />}
         successText={<CheckIcon className="text-brand-success" />}
